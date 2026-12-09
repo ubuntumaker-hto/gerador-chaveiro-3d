@@ -9,13 +9,13 @@ O gerador 3D agora oferece acesso direto aos dois geradores SVG do NuRIA:
 ### Chaveiros com nome
 
 ```text
-https://marangoni.github.io/keychain-generator/
+https://ubuntumaker-hto.github.io/keychain-generator/
 ```
 
 ### Chaveiros com emoji
 
 ```text
-https://marangoni.github.io/keychain-emoji-generator/
+https://ubuntumaker-hto.github.io/keychain-emoji-generator/
 ```
 
 O fluxo para o estudante fica:
