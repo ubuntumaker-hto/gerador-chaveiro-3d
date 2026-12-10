@@ -21,9 +21,35 @@
         }
     }
     </script>
+    <link rel="stylesheet" href="analytics.css">
+    <script type="module">
+        import { initAnalytics } from "./analytics.js";
+
+        initAnalytics({
+            measurementId: "G-M36REG812P",
+            productionUrl: new URL("https://ubuntumaker-hto.github.io/gerador-chaveiro-3d/"),
+            pageTitle: "Gerador de Chaveiros 3D - NuRIA Maker",
+            environment: "test",
+            preferenceKey: "ubuntumaker-gerador-chaveiro-3d-analytics-v1",
+            cookiePrefix: "um_gerador_chaveiro_3d",
+            notice: document.querySelector("#aviso-cookies"),
+            preferences: document.querySelector("#preferencias-cookies"),
+            accept: document.querySelector("#aceitar-cookies"),
+            refuse: document.querySelector("#recusar-cookies"),
+        });
+    </script>
 </head>
 
 <body>
+
+<section id="aviso-cookies" class="aviso-cookies" aria-label="Cookies de estatísticas" hidden>
+    <p>Com sua autorização, usamos cookies do Google Analytics para medir visitas.</p>
+    <div class="acoes-cookies">
+        <button id="aceitar-cookies" type="button">Aceitar</button>
+        <button id="recusar-cookies" type="button">Recusar</button>
+    </div>
+</section>
+
 
 <header class="topo">
     <div class="topo-conteudo">
@@ -39,7 +65,7 @@
 
         <div class="topo-status">
             <span id="statusTopo">Aguardando SVG</span>
-            <span class="versao">v0.5.5</span>
+            <span class="versao">v0.6.0</span>
         </div>
 
     </div>
@@ -551,12 +577,15 @@
     </div>
 
     <div>
-        v0.5.5
+        v0.6.0
     </div>
 </footer>
 
 
-<script type="module" src="script.js?v=0.5.5"></script>
+<script type="module" src="script.js?v=0.6.0"></script>
 
+<button id="preferencias-cookies" type="button" aria-controls="aviso-cookies" hidden>
+    Preferências de cookies
+</button>
 </body>
 </html>
